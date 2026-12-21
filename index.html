@@ -65,9 +65,35 @@ a:focus-visible{outline:3px solid #67E8F9;outline-offset:3px}
 </main>
 
 <style>
+.how{padding:clamp(32px,5vw,64px) max(5vw,16px) 0;background:#F1F5F9}
+.how h2{font-size:clamp(26px,3vw,34px);color:var(--navy);margin-bottom:20px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;list-style:none;margin:0;padding:0}
+.steps li{background:#fff;border:1px solid #DBEAFE;border-radius:16px;padding:22px}
+.steps .n{display:inline-flex;width:36px;height:36px;border-radius:50%;background:var(--sun);color:#0F172A;font:700 18px/36px "Space Grotesk",sans-serif;justify-content:center;margin-bottom:12px}
+.steps .when{display:block;font:600 12px/1 Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);margin-bottom:12px}
+.steps li:first-child{border-color:var(--sun);border-width:2px}
+.steps b{display:block;font-size:18px;color:#0F172A;margin-bottom:6px}
+.steps p{color:#475569}
+.steps .go{display:inline-block;margin-top:12px;font-weight:600;color:var(--blue);text-decoration:none}
+.steps .go:hover{text-decoration:underline}
+@media(max-width:760px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="how" id="how">
+<div class="wrap">
+<h2>How it will work</h2>
+<ol class="steps">
+<li><span class="when">Now</span><span class="n">1</span><b>Register</b><p>It takes under a minute, and it doesn&#39;t commit you to anything.</p><a class="go" href="https://tally.so/r/PRAZpQ">Register your interest &rarr;</a></li>
+<li><span class="when">When we launch near you</span><span class="n">2</span><b>Get verified</b><p>We&#39;ll walk you through the checks and online training.</p></li>
+<li><span class="when">Then</span><span class="n">3</span><b>Pick jobs and earn</b><p>Accept the jobs that suit you, and see what you could earn before you say yes.</p></li>
+</ol>
+</div>
+</section>
+<style>
 .faq{padding:clamp(32px,5vw,64px) max(5vw,16px);background:#F1F5F9}
-.faq .wrap{max-width:820px}
+.faq .wrap,.how .wrap{max-width:820px}
 .faq h2{font-size:clamp(26px,3vw,34px);color:var(--navy);margin-bottom:20px}
+.faq h3{font:600 13px/1 Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#64748B;margin:28px 0 12px}
+.faq h3:first-of-type{margin-top:4px}
 .faq details{background:#fff;border:1px solid #DBEAFE;border-radius:16px;margin-bottom:12px}
 .faq summary{cursor:pointer;list-style:none;padding:18px 52px 18px 22px;font-weight:600;font-size:17px;color:#0F172A;position:relative}
 .faq summary::-webkit-details-marker{display:none}
@@ -79,6 +105,7 @@ a:focus-visible{outline:3px solid #67E8F9;outline-offset:3px}
 <section class="faq" id="faq">
 <div class="wrap">
 <h2>Good to know</h2>
+<h3>About Scout</h3>
 <details>
 <summary>Who&#39;s behind Scout?</summary>
 <p>A small team with nearly 20 years&#39; experience in energy and utilities. We built Scout to make it simple to earn from local jobs. You&#39;ll see what you could earn before you accept a job, and our team is just a message away if you need support.</p>
@@ -88,6 +115,11 @@ a:focus-visible{outline:3px solid #67E8F9;outline-offset:3px}
 <p>Scout is launching in England, Scotland and Wales in 2027. We&#39;ll start in a few areas first, and where people register helps us choose them.</p>
 <p>Know someone who&#39;d make a great Scouter? We&#39;re planning rewards for referrals, so ask them to register and enter your email address. See &ldquo;<a href="#refer" onclick="document.getElementById('refer').open=true">Can I refer a friend?</a>&rdquo; below.</p>
 </details>
+<details id="refer">
+<summary>Can I refer a friend?</summary>
+<p>Yes, please do. We&#39;re planning rewards for people who refer new Scouters, and we&#39;ll share the details closer to launch. For now, ask your friend to enter your email address when they register.</p>
+</details>
+<h3>Getting started</h3>
 <details>
 <summary>Do I need experience?</summary>
 <p>No. Knowledge of the metering industry is a bonus, but it isn&#39;t essential. We&#39;ll give you the training you need.</p>
@@ -97,17 +129,18 @@ a:focus-visible{outline:3px solid #67E8F9;outline-offset:3px}
 <p>No. Many jobs can be reached on foot, by bike or by public transport. A car makes jobs in rural areas easier to reach. If you drive to Scout jobs, check that your car insurance covers business use.</p>
 </details>
 <details>
-<summary>Am I committing to anything?</summary>
-<p>No. You&#39;ll be self-employed, so you pick the jobs that suit you, when they suit you.</p>
-</details>
-<details>
 <summary>How old do I need to be?</summary>
 <p>You need to be 18 or over.</p>
 </details>
 <details>
 <summary>What do I need to get started?</summary>
-<p>A smartphone, so you can use the Scout app to accept jobs and report back from site. You&#39;ll also be able to see how much you&#39;ve earned in the app.</p>
+<p>A smartphone, so you can use the Scout app to accept jobs and report back from site.</p>
 </details>
+<details>
+<summary>What happens after I register?</summary>
+<p>We&#39;ll add you to our list and email you when Scout is launching near you. Registering doesn&#39;t commit you to anything, and you can ask us to remove your details at any time.</p>
+</details>
+<h3>Checks and how it works</h3>
 <details>
 <summary>What checks will I need?</summary>
 <p>Before your first job, we&#39;ll check that you have the right to work in the UK. We&#39;ll also ask for a Basic DBS check in England and Wales, or a Basic Disclosure from Disclosure Scotland. We&#39;ll explain exactly what you need when we invite you to join, so please don&#39;t send us any documents now.</p>
@@ -116,13 +149,9 @@ a:focus-visible{outline:3px solid #67E8F9;outline-offset:3px}
 <summary>What training will I get?</summary>
 <p>Before you take on any jobs, we&#39;ll give you online training so you&#39;re confident doing them. When you&#39;re out on a job, our support team will be on hand if you need help.</p>
 </details>
-<details id="refer">
-<summary>Can I refer a friend?</summary>
-<p>Yes, please do. We&#39;re planning rewards for people who refer new Scouters, and we&#39;ll share the details closer to launch. For now, ask your friend to enter your email address when they register.</p>
-</details>
 <details>
-<summary>What happens after I register?</summary>
-<p>We&#39;ll add you to our list and email you when Scout is launching near you. Registering doesn&#39;t commit you to anything, and you can ask us to remove your details at any time.</p>
+<summary>Am I committing to anything?</summary>
+<p>No. You&#39;ll be self-employed, so you pick the jobs that suit you, when they suit you.</p>
 </details>
 </div>
 </section>
